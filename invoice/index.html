@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="robots" content="noindex, nofollow"/>
+<title>Invoice Policy — Moon Marketing</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --orange:#FF6B2C;--ink:#1C1917;--muted:#9C958F;
+  --off:#F8F7F5;--border:#EDEBE7;--white:#fff;
+  --font-body:'DM Sans',sans-serif;
+  --font-display:'Fraunces',serif;
+}
+body{font-family:var(--font-body);background:var(--off);color:var(--ink);line-height:1.7}
+
+/* NAV */
+nav{background:var(--white);border-bottom:1px solid var(--border);padding:16px 24px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:10}
+.nav-orb{width:32px;height:32px;background:var(--orange);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.nav-orb svg{width:15px;height:15px;fill:white}
+.nav-name{font-family:var(--font-display);font-size:18px;font-weight:600}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#FF6B2C,#F5A623);padding:64px 24px 48px;text-align:center}
+.hero h1{font-family:var(--font-display);font-size:clamp(28px,5vw,42px);font-weight:400;color:white;margin-bottom:10px}
+.hero h1 em{font-style:italic;font-weight:300}
+.hero p{color:rgba(255,255,255,.8);font-size:15px}
+
+/* CONTENT */
+.container{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+.last-updated{font-size:13px;color:var(--muted);margin-bottom:40px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+
+h2{font-family:var(--font-display);font-size:22px;font-weight:400;color:var(--ink);margin:40px 0 14px}
+h2:first-of-type{margin-top:0}
+p{font-size:15px;color:#3D3530;margin-bottom:14px}
+ul{margin:0 0 14px 20px}
+ul li{font-size:15px;color:#3D3530;margin-bottom:6px}
+a{color:var(--orange);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.highlight-box{background:var(--white);border-radius:16px;border:1.5px solid var(--border);padding:24px;margin:28px 0}
+.highlight-box p{margin:0;font-size:14px}
+.warning-box{background:#FFF0E9;border-radius:16px;border:1.5px solid #FFD5BC;padding:24px;margin:28px 0}
+.warning-box p{margin:0;font-size:14px;color:#7A3010}
+
+/* FEE TABLE */
+.fee-table{width:100%;border-collapse:collapse;background:var(--white);border:1.5px solid var(--border);border-radius:16px;overflow:hidden;margin:20px 0 14px;font-size:15px}
+.fee-table th{background:var(--ink);color:white;font-weight:500;text-align:left;padding:12px 16px;font-size:13px;letter-spacing:.02em}
+.fee-table td{padding:12px 16px;border-top:1px solid var(--border);color:#3D3530}
+.fee-table td:last-child,.fee-table th:last-child{text-align:right}
+.fee-table tr.cap td{font-weight:600;color:var(--ink)}
+
+/* FOOTER */
+footer{background:var(--ink);color:rgba(255,255,255,.6);text-align:center;padding:24px;font-size:13px}
+footer a{color:rgba(255,255,255,.8)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-orb"><svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></div>
+  <span class="nav-name">Moon Marketing</span>
+</nav>
+
+<div class="hero">
+  <h1>Invoice <em>Policy</em></h1>
+  <p>Payment terms, late fees and extensions</p>
+</div>
+
+<div class="container">
+  <p class="last-updated">Applies to all invoices issued on or after 1 January 2027</p>
+
+  <div class="highlight-box">
+    <p>All invoices and quotes from Moon Marketing are subject to this policy. These terms are permanently available at <strong>moon-marketing.net/invoice</strong>. Paying an invoice, or accepting a quote, means you accept these terms.</p>
+  </div>
+
+  <h2>1. Due Dates</h2>
+  <p>Every invoice states its due date. Invoices are issued with a due date of 7 days or more from the date of issue. Payment is due in full by that date.</p>
+  <p>Invoices may be issued before work has commenced.</p>
+
+  <h2>2. Late Fees</h2>
+  <p>Late fees are applied automatically. No reminder is required before a fee applies.</p>
+  <ul>
+    <li>If payment has not been received more than 3 days after the due date, a late fee of <strong>10% of the invoice total</strong> is added. The 3rd day after the due date is not counted, so the fee applies from the 4th day.</li>
+    <li>A further <strong>10% of the invoice total</strong> is added for each additional week the invoice remains unpaid.</li>
+    <li>Late fees are capped at <strong>50% of the invoice total</strong>.</li>
+  </ul>
+  <p>All late fees are calculated on the original invoice total.</p>
+
+  <h2>3. Worked Example</h2>
+  <p>An invoice of $1,000 is due on the 1st of the month.</p>
+  <table class="fee-table">
+    <tr><th>If still unpaid on</th><th>Late fee</th><th>Amount owing</th></tr>
+    <tr><td>The 1st to the 4th</td><td>None</td><td>$1,000</td></tr>
+    <tr><td>The 5th</td><td>10%</td><td>$1,100</td></tr>
+    <tr><td>The 12th</td><td>20%</td><td>$1,200</td></tr>
+    <tr><td>The 19th</td><td>30%</td><td>$1,300</td></tr>
+    <tr><td>The 26th</td><td>40%</td><td>$1,400</td></tr>
+    <tr class="cap"><td>The 2nd of the next month, and after</td><td>50% (maximum)</td><td>$1,500</td></tr>
+  </table>
+  <p>The amount owing never exceeds $1,500 on a $1,000 invoice.</p>
+
+  <h2>4. Extensions</h2>
+  <p>You may request an extension to a due date by email. Moon Marketing may approve or deny any extension request for any reason or no reason. An extension applies only once it has been approved in writing. Unless an extension has been approved, the original due date and late fees stand.</p>
+
+  <div class="warning-box">
+    <p>Requesting an extension does not stop late fees from applying. Only an extension approved in writing by Moon Marketing changes the due date.</p>
+  </div>
+
+  <h2>5. Withholding Work</h2>
+  <p>Moon Marketing reserves the right to withhold or pause work while any invoice remains unpaid. This applies for any length of time the invoice is unpaid, and for any reason or no reason.</p>
+
+  <h2>6. Quotes</h2>
+  <p>All quotes are subject to our standard invoicing practices, as set out on this page. Accepting a quote means the resulting invoice is subject to this invoice policy.</p>
+
+  <h2>7. Changes to This Policy</h2>
+  <p>Moon Marketing may update this policy. Each invoice is governed by the version of this policy in place on the date that invoice was issued.</p>
+
+  <h2>8. Contact Us</h2>
+  <p>For questions about an invoice, or to request an extension:</p>
+  <ul>
+    <li><strong>Email:</strong> <a href="mailto:curtis@moon-marketing.net">curtis@moon-marketing.net</a></li>
+    <li><strong>Website:</strong> <a href="https://moon-marketing.net">moon-marketing.net</a></li>
+  </ul>
+</div>
+
+<footer>
+  <p>© 2026 Moon Marketing · <a href="/privacy-policy.html">Privacy Policy</a> · <a href="mailto:curtis@moon-marketing.net">Contact</a></p>
+</footer>
+
+</body>
+</html>
