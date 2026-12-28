@@ -81,26 +81,23 @@ footer a{color:rgba(255,255,255,.8)}
   <p>Invoices may be issued before work has commenced.</p>
 
   <h2>2. Late Fees</h2>
-  <p>Late fees are applied automatically. No reminder is required before a fee applies.</p>
+  <p>Late fees are applied automatically. No reminder is required before a fee applies. If an invoice is not paid in full by its due date:</p>
   <ul>
-    <li>If payment has not been received more than 3 days after the due date, a late fee of <strong>10% of the invoice total</strong> is added. The 3rd day after the due date is not counted, so the fee applies from the 4th day.</li>
-    <li>A further <strong>10% of the invoice total</strong> is added for each additional week the invoice remains unpaid.</li>
-    <li>Late fees are capped at <strong>50% of the invoice total</strong>.</li>
+    <li>A one-off <strong>$50 admin fee</strong> is added once the invoice is overdue.</li>
+    <li>Interest of <strong>2% per month</strong> is charged on the unpaid invoice balance from the due date until it is paid. Part months are charged pro rata by the day.</li>
+    <li>If an invoice has to be sent for collection, any <strong>reasonable debt recovery costs</strong>, such as collection agency or legal fees, are added.</li>
   </ul>
-  <p>All late fees are calculated on the original invoice total.</p>
+  <p>Interest is calculated on the unpaid invoice balance only, not on the admin fee or other fees.</p>
 
   <h2>3. Worked Example</h2>
   <p>An invoice of $1,000 is due on the 1st of the month.</p>
   <table class="fee-table">
-    <tr><th>If still unpaid on</th><th>Late fee</th><th>Amount owing</th></tr>
-    <tr><td>The 1st to the 4th</td><td>None</td><td>$1,000</td></tr>
-    <tr><td>The 5th</td><td>10%</td><td>$1,100</td></tr>
-    <tr><td>The 12th</td><td>20%</td><td>$1,200</td></tr>
-    <tr><td>The 19th</td><td>30%</td><td>$1,300</td></tr>
-    <tr><td>The 26th</td><td>40%</td><td>$1,400</td></tr>
-    <tr class="cap"><td>The 2nd of the next month, and after</td><td>50% (maximum)</td><td>$1,500</td></tr>
+    <tr><th>If paid</th><th>Fees added</th><th>Amount owing</th></tr>
+    <tr><td>By the due date</td><td>None</td><td>$1,000</td></tr>
+    <tr><td>One month late</td><td>$50 admin fee + $20 interest</td><td>$1,070</td></tr>
+    <tr><td>Two months late</td><td>$50 admin fee + $40 interest</td><td>$1,090</td></tr>
   </table>
-  <p>The amount owing never exceeds $1,500 on a $1,000 invoice.</p>
+  <p>Debt recovery costs are added on top only if the invoice is sent for collection.</p>
 
   <h2>4. Extensions</h2>
   <p>You may request an extension to a due date by email. Moon Marketing may approve or deny any extension request for any reason or no reason. An extension applies only once it has been approved in writing. Unless an extension has been approved, the original due date and late fees stand.</p>
